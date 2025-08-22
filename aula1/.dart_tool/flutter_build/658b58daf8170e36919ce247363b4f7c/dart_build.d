@@ -1,0 +1,1 @@
+ /home/local/Documentos/desenvolvimento-mobile/aula1/.dart_tool/flutter_build/658b58daf8170e36919ce247363b4f7c/dart_build_result.json: 

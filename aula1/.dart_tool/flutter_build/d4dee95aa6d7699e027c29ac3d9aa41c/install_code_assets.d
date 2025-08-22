@@ -1,0 +1,1 @@
+ /home/local/Documentos/desenvolvimento-mobile/aula1/.dart_tool/flutter_build/d4dee95aa6d7699e027c29ac3d9aa41c/native_assets.json: 
